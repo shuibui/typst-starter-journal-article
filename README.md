@@ -194,7 +194,7 @@ See [the template](./template/main.typ) for full example.
 
 ```typst
 #show: article.with(
-  title: "Artile Title",
+  title: "Article Title",
   authors: (
     "Author One": author-meta(
       "UCL", "TSU",
@@ -224,7 +224,7 @@ See [the template](./template/main.typ) for full example.
 
 ```typst
 #show: article.with(
-  title: "Artile Title",
+  title: "Article Title",
   authors: (
     "Author One": author-meta(
       "UCL", "TSU",
@@ -261,7 +261,7 @@ See [the template](./template/main.typ) for full example.
 
 ```typst
 #show: article.with(
-  title: "Artile Title",
+  title: "Article Title",
   authors: (
     "Author One": author-meta("UCL", email: "author.one@inst.ac.uk"),
     "Author Two": author-meta("TSU")
@@ -306,7 +306,7 @@ See [the template](./template/main.typ) for full example.
 
 ```typst
 #show: article.with(
-  title: "Artile Title",
+  title: "Article Title",
   authors: (
     "Author One": author-meta("UCL", email: "author.one@inst.ac.uk"),
     "Author Two": author-meta("TSU")
